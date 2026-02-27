@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=390, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>FLOW E&M CONNECT</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    background:#000;
+    display:flex;
+    justify-content:center;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+
+/* 고정 레이아웃 */
+.container{
+    width:390px;
+    height:844px;
+    position:relative;
+    background:url('bg.jpg') center/cover no-repeat;
+    overflow:hidden;
+}
+
+/* 상단 블러 카드 */
+.card{
+    position:absolute;
+    top:70px;
+    left:20px;
+    width:350px;
+    height:440px;
+    padding:28px;
+    border-radius:28px;
+    background:rgba(0,0,0,0.55);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    color:#fff;
+}
+
+.name{
+    font-size:28px;
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+.role{
+    font-size:17px;
+    margin-bottom:18px;
+}
+
+.tag{
+    display:inline-block;
+    padding:7px 16px;
+    border-radius:22px;
+    background:rgba(255,255,255,0.18);
+    font-size:13px;
+    margin-bottom:28px;
+}
+
+.contact{
+    font-size:17px;
+    line-height:30px;
+}
+
+/* 버튼 */
+.links{
+    position:absolute;
+    bottom:190px;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:16px;
+}
+
+.link-btn{
+    width:340px;
+    padding:17px;
+    border-radius:32px;
+    background:#2a2a2a;
+    color:#fff;
+    text-align:center;
+    text-decoration:none;
+    font-size:17px;
+    transition:0.2s ease;
+}
+
+.link-btn:active{
+    transform:scale(0.97);
+    background:#444;
+}
+
+/* 하단 */
+.divider{
+    position:absolute;
+    bottom:140px;
+    left:25px;
+    width:340px;
+    height:1px;
+    background:#aaa;
+    opacity:0.6;
+}
+
+.footer{
+    position:absolute;
+    bottom:80px;
+    width:100%;
+    text-align:center;
+    color:#fff;
+    font-size:18px;
+    letter-spacing:0.5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <div class="name">조수현 | SuHyeon</div>
+        <div class="role">FLOW CONNECT | 대표 담당자 & DEV</div>
+        <div class="tag">운영진 | 개발자 | 커뮤니티</div>
+
+        <div class="contact">
+            CONTACT<br><br>
+            EMAIL : suhyeon35csh35@gmail.com
+        </div>
+    </div>
+
+    <div class="links">
+        <a class="link-btn" href="https://www.instagram.com/su_hyeon_35?igsh=ejFyZzJ6cGxscWV5&utm_source=qr" target="_blank">
+            INSTAGRAM (Su_Hyeon_35)
+        </a>
+
+        <a class="link-btn" href="https://www.tiktok.com/@su_hyeon035?_r=1&_t=ZS-94GnUt5kbET" target="_blank">
+            TikTok (Su_Hyeon_35)
+        </a>
+
+        <a class="link-btn" href="https://win2hg1-star.github.io/flowe-mkrofficeweb.connect/" target="_blank">
+            FLOW E&M CONNECT WEB (DEV)
+        </a>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="footer">
+        FLOW E&M CONNECT BUSINESS CARD AT (SuHyeon)
+    </div>
+
+</div>
+
+</body>
+</html>
